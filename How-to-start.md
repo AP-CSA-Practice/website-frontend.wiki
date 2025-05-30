@@ -1,5 +1,19 @@
 # React 開發環境指令說明
 
+## 前置需求安裝
+
+### 1. 安裝 Node.js
+- 前往 [Node.js 官網](https://nodejs.org/)
+- 下載 LTS 版本（推薦穩定版）
+- 執行安裝程式，一路按「下一步」即可
+- Node.js 會自動包含 npm（套件管理工具）
+
+### 2. 驗證安裝成功
+```bash
+node --version
+npm --version
+```
+
 ## 初次設定指令（只需執行一次）
 
 ### 1. 設定 PowerShell 執行政策
