@@ -100,7 +100,8 @@ netstat -ano | findstr :3000
 # 2. 切換到專案目錄
 cd D:\Project\AP_CSA_Practice\website-frontend
 
-# 3. 啟動開發伺服器
+# 3. 啟動開發伺服器 
+# 網址是: http://localhost:3000
 npm start
 
 # 4. 開發完成後停止伺服器
